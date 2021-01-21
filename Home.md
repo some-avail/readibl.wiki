@@ -17,5 +17,7 @@ To reformat a text or webpage do the following (basic mode):
     3. After another button-click the word-frequencies will calculated, to give an impression of the content of the text.
     4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
 
-    
+## Text-language (processing language) drowdown
+Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files english.dat and dutch.dat exist. However new files can be created, like for example french.dat. The existence of the file must announced in the config-file 
+
 
