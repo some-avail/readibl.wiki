@@ -1,8 +1,9 @@
-## Manual for Readibl Text Reformatter
+# Manual for Readibl Text Reformatter
 Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). After installation, the program must be started and can then be accessed thru the weblink:
 [http://localhost:5050/flashread-form](http://localhost:5050/flashread-form)
-
+## Basic usage
 After start-up you get the following web-interface:
+
 ![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/after_readibl.png)
 
 To reformat a text or webpage do the following (basic mode):
