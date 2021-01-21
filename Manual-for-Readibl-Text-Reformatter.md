@@ -21,7 +21,7 @@ To reformat a text or webpage do the following (basic mode):
 Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files english.dat and dutch.dat exist. However new files can be created, like for example french.dat. You can model a new file french.dat after the file english.dat. The existence of the file must be announced in settings_flashread.conf which is the general config-file for Readibl. Just add ",,french" without the quotes after the line starting with "text-language". The setup of the file language.dat will be treated in another place.
 
 ## Tag-list dropdown
-The tag-list dropdown allows you to pick which html-element(s) must be parsed for reformatting. 
+The tag-list dropdown allows you to pick which html-element(s) must be parsed for reformatting. Most content is stored the paragraph-element. In extraction-mode it usefull to extract the headings as well. If you want for example (un)ordered lists to be reformatted, you can "Full list".
 
 ## Jump to end (checkbox)
 When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
