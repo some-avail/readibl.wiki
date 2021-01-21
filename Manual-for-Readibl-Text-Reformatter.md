@@ -22,9 +22,13 @@ Select the text-language dropdown matching the language of the text you want to 
 ## Tag-list dropdown
 The tag-list dropdown allows you to pick which html-element(s) must be parsed for reformatting. 
 
-## Jump to end
+## Jump to end (checkbox)
 When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
 
-## Summarize your text
+## Summarize your text (checkbox)
 Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language.dat, like summary_english.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one.
+
+## In-site reformatting (checkbox)
+Until now the way to go was extract text from webpages, reformat it and put in the right panel. By checking this box (together with jump-to-end, and the first radio-button) you can format the text within the original website, thus keeping the format and pictures that belong to it. Most but not all sites can be reformatted this way. (some use obscure html-elements for example). For now you have to do the pasting thing to get the website reformatted. In an ideal future one could navigate the reformatted website but that can not be done with Readibl. That would require a dedicated browser I think. 
+
 
