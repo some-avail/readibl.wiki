@@ -1,5 +1,6 @@
-Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). After installation, the program must be started and can then be accessed thru the weblink:
+Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). After installation, the program must be started. Once started it works as a local webserver serving one page for now. It can then be accessed thru the weblink:
 [http://localhost:5050/flashread-form](http://localhost:5050/flashread-form)
+
 ## Basic usage
 After start-up you get the following web-interface:
 
@@ -26,12 +27,12 @@ The tag-list dropdown allows you to pick which html-element(s) must be parsed fo
 When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
 
 ## Summarize your text (checkbox)
-Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language.dat, like summary_english.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one.
+Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language.dat, like summary_english.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one. The summarize-option works only in the extraction-mode or off-site-mode (see following option).
 
 ## In-site reformatting (checkbox)
-Until now the way to go was extract text from webpages, reformat it and put in the right panel. By checking this box (together with jump-to-end, and the first radio-button) you can format the text within the original website, thus keeping the format and pictures that belong to it. Most but not all sites can be reformatted this way. (some use obscure html-elements for example). For now you have to do the pasting thing to get the website reformatted. In an ideal future one could navigate the reformatted website but that can not be done with Readibl. That would require a dedicated browser I think. 
+Until now the way to go was extract text from webpages, reformat it and put in the right panel (extraction or off-site mode). By checking this box (together with jump-to-end, and the first radio-button) you can format the text within the original website, thus keeping the format and pictures that belong to it. Most but not all sites can be reformatted this way. (some use obscure html-elements for example). For now you have to do the pasting thing to get the website reformatted. In an ideal situation one could navigate the reformatted website but that can not be done with Readibl. That would require a dedicated browser I think. 
 
 ## Open result in new tab (checkbox)
 The above option reformats in the website itself, thus loading that website instead of Readibl. Hence the option to open a website in a new tab. There is however a little catch to reckon with. To make this option work, you must check the box and press the main button, so that the readible-server gets the info that new tabs must be created instead of loading in the current tab. After that this option is checked it will propagate in subsequent tabs. The other way around to disable this checkbox, you have to reload the main Readibl tab (or another one) by pressing enter in the address-bar of press F5.
 
-
+To be continued...
