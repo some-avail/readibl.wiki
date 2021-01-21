@@ -26,5 +26,5 @@ The tag-list dropdown allows you to pick which html-element(s) must be parsed fo
 When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
 
 ## Summarize your text
-Checking the summary-box 
+Checking the summary-box will not extract the whole text 
 
