@@ -1,5 +1,20 @@
 ## Manual for Readibl Text Reformatter
-Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). The program must be started and can then be accessed thru the weblink:
+Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). After installation, the program must be started and can then be accessed thru the weblink:
 [http://localhost:5050/flashread-form](http://localhost:5050/flashread-form)
 
 After start-up you get the following web-interface:
+![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/after_readibl.png)
+
+To reformat a text or webpage do the following (basic mode):
+1. Copy a piece of text of a weblink.
+2. Load or reload the page thru above link so that the state of the image arises.
+3. Click the button choose-and-run repetitively to perform the actions from the radio-buttons below the main button. (web-servers that work without javascript have often only one button to Submit).
+    1. The clipboard-text will be pasted to the box below.
+    2. Case of:
+        1. Clipboard-text. It will transferred to the right panel for initial assesment.
+        2. Clipboard-weblink. The weblink will be copied to the textbox below. Also the corresponding website is retrieved and put in the first textbox (where the pasted item was). Also the retrieved text will be displayed on the right panel, still not reformatted.
+    3. After another button-click the word-frequencies will calculated, to give an impression of the content of the text.
+    4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
+
+    
+
