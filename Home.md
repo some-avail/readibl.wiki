@@ -18,6 +18,6 @@ To reformat a text or webpage do the following (basic mode):
     4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
 
 ## Text-language (processing language) drowdown
-Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files english.dat and dutch.dat exist. However new files can be created, like for example french.dat. The existence of the file must announced in the config-file 
+Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files english.dat and dutch.dat exist. However new files can be created, like for example french.dat. The existence of the file must be announced in settings_flashread.conf which is the general config-file for Readibl. Just add ",,french" without the quotes after the line starting with "text-language".
 
 
