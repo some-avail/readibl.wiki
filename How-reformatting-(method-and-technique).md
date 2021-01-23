@@ -1,7 +1,7 @@
-The reformatting is done by taking the text and surrounding words or word-parts with marked-up-styling. For example, prepositions like the word "into" take on a green color:  
+The reformatting is done by taking the text and surrounding words or word-parts with html-markup-styling. For example, prepositions like the word "into" take on a green color:  
 `<span style=color:limegreen> into </span>`
 
-In the definition-file english.dat (or genericly language.dat) are categories (below in capitals) of words/strings listed that will get each their own style. Below are listed per category:
+In the definition-file "english.dat" (or genericly "language.dat") are categories (below in capitals) of words/strings listed that will get each their own style. Below are listed per category:
 * categorial headers
 * one sample string to be styled (a line in the definition-file)
 * the html-styling code (the word "line" designates the stylable string)
@@ -23,9 +23,9 @@ Styling code: `"<br>" & line`
 Explanation: A line-break is placed BEFORE the word "that" so that a subsentence is created on the following line starting with "that".
 
 VERBS TO HANDLE  
- be 
-Styling code:
-Explanation: 
+ be  
+Styling code: `"<span style=color:magenta>" & line & "</span>"`  
+Explanation: the verb (or verb-part) is colored magenta; a pinkish color that is pretty strong highlighting because are so important in a sentence.  
 
 
 
