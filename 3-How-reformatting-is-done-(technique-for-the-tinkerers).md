@@ -40,7 +40,7 @@ Explanation: This group concerns words that compare or link sentence-parts but c
 
 PREPOSITIONS TO HANDLE  
  on  
-Styling code: "<span style=color:limegreen>" & line & "</span>"  
+Styling code: `"<span style=color:limegreen>" & line & "</span>"`  
 Explanation: Prepositions (green) are also usefull to separate word-groups.  
   
 NOUN-ANNOUNCERS TO HANDLE  
@@ -50,12 +50,12 @@ Explanation: The color is light-brown. These words announce a group of words wit
   
 NOUN-REPLACERS TO HANDLE  
  I  
-Styling code: "<span style=color:darkturquoise>" & line & "</span>"  
+Styling code: `"<span style=color:darkturquoise>" & line & "</span>"`  
 Explanation: These words replace or stand for nouns, hence they are also called pronouns.  
   
 AMBIGUOUS WORD-FUNCTIONS TO HANDLE  
  to  
-Styling code: "<span style=color:#e6b800>" & line & "</span>"  
+Styling code: `"<span style=color:#e6b800>" & line & "</span>"`  
 Explanation: The color is ochre-yellow. These words indicate a verbs or some other function (because verbs are crucial to understand a sentence). The example " to " often announces a verb (I want to walk), but it can also be just a preposition (he goes to school).  
   
 
