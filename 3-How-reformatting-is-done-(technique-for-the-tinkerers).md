@@ -7,7 +7,7 @@ In the definition-file "english.dat" (or genericly "language.dat") are categorie
 * one sample string to be styled (a line in the definition-file)
 * the html-styling code (the word "line" designates the stylable string)
 * an explanation of the formatting string
-  
+
 PUNCTUATION OF SENTENCES TO HANDLE  
 .  
 Styling code: `line & "<br>&nbsp;&nbsp;&nbsp;&nbsp;"`  
@@ -68,5 +68,11 @@ Summarizing, the stylable strings / line of the language.dat file have one of th
 ## False positives
 Above we saw allready that false positives arise easily but must be avoided (or at least be indicated like in the ochre-yellow case). However they cannot be avoided totally. 
 
-## 
+## Public lists
+Until now I have myself compiled the language.dat files. A possible future option is to use public lists of words with grammatical functions. However, the longer the list becomes, the slower the processing will become. Also I have not yet searched for these public options. Another option would be some library that can do natural language parsing, but I have not looked for those either (as far as they exist and are reliable).
+
+## Non-ascii characters
+I have not yet investigated if non-ascii or other exotic characters can be used for parsing. I will soon check that out.
+
+
 
