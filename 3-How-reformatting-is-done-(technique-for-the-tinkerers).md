@@ -29,7 +29,7 @@ Styling code: `"<span style=color:magenta>" & line & "</span>"`
 Explanation: the verb (or verb-part) is colored magenta; a pinkish color that is pretty strong highlighting because are so important in a sentence.  
 
 
-
+To do: explain other categories:
 
         "SIGNAL-WORDS TO HANDLE",
         "LINK-WORDS TO HANDLE",
@@ -46,5 +46,5 @@ The stylable strings / line of the language.dat file have the following characte
 * the strings can be prepended or postpended with space like " be ".
 
 False positives
-
+Explain FPs
 
