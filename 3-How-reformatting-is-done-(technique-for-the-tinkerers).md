@@ -44,27 +44,29 @@ Styling code: "<span style=color:limegreen>" & line & "</span>"
 Explanation: Prepositions (green) are also usefull to separate word-groups.  
   
 NOUN-ANNOUNCERS TO HANDLE  
-The 
-Styling code: `"<span style=color:#b35919>" & line & "</span>"`
-Explanation: The color is light-brown. These words announce a group of words with at least 1 noun in it. Also adverbs, adjectives and chained nouns can be part of this group.
-
-NOUN-REPLACERS TO HANDLE
- I 
-Styling code: "<span style=color:darkturquoise>" & line & "</span>"
-Explanation: These words replace or stand for nouns, hence they are also called pronouns. 
-
-AMBIGUOUS WORD-FUNCTIONS TO HANDLE
- to 
-Styling code: "<span style=color:#e6b800>" & line & "</span>"
-Explanation: The color is ochre-yellow. These words indicate a verbs or some other function (because verbs are crucial to understand a sentence). The example " to " often announces a verb (I want to walk), but it can also be just a preposition (he goes to school).
-
+The  
+Styling code: `"<span style=color:#b35919>" & line & "</span>"`  
+Explanation: The color is light-brown. These words announce a group of words with at least 1 noun in it. Also adverbs, adjectives and chained nouns can be part of this group.  
+  
+NOUN-REPLACERS TO HANDLE  
+ I  
+Styling code: "<span style=color:darkturquoise>" & line & "</span>"  
+Explanation: These words replace or stand for nouns, hence they are also called pronouns.  
+  
+AMBIGUOUS WORD-FUNCTIONS TO HANDLE  
+ to  
+Styling code: "<span style=color:#e6b800>" & line & "</span>"  
+Explanation: The color is ochre-yellow. These words indicate a verbs or some other function (because verbs are crucial to understand a sentence). The example " to " often announces a verb (I want to walk), but it can also be just a preposition (he goes to school).  
+  
 
 ## Additional remarks
-The stylable strings / line of the language.dat file have the following characteristics:
+Summarizing, the stylable strings / line of the language.dat file have one of the following characteristics:
 * they are a punctuation, like "." or "?"
 * they are either a word or a word-part; for example to identify the verbal past tense the string "ed " can be used.
-* the strings can be prepended or postpended with space like " be ".
+* the strings can be prepended or postpended with a space like " be ". This is often needed to distinguish from other words. For example if you have "ed" you get past tense words, but words like edict, edible etc. Therefore "ed " is preferred.
 
-False positives
-Explain FPs
+## False positives
+Above we saw allready that false positives arise easily but must be avoided (or at least be indicated like in the ochre-yellow case). However they cannot be avoided totally. 
+
+## 
 
