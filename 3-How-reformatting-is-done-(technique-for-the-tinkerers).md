@@ -63,7 +63,7 @@ Explanation: The color is ochre-yellow. These words indicate a verbs or some oth
 Summarizing, the stylable strings / line of the language.dat file have one of the following characteristics:
 * they are a punctuation, like "." or "?"
 * they are either a word or a word-part; for example to identify the verbal past tense the string "ed " can be used.
-* the strings can be prepended or postpended with a space like " be ". This is often needed to distinguish from other words. For example if you have "ed" you get past tense words, but words like edict, edible etc. Therefore "ed " is preferred.
+* the strings can be prepended or postpended with a space like " be ". This is often needed to distinguish from other words. For example if you have "ed" you get past tense words, but also words like edict, edible etc. Therefore "ed " is preferred.
 
 ## False positives
 Above we saw allready that false positives arise easily but must be avoided (or at least be indicated like in the ochre-yellow case). However they cannot be avoided totally. 
