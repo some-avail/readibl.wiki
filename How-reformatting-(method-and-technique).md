@@ -1,6 +1,7 @@
 The reformatting is done by taking the text and surrounding words or word-parts with html-markup-styling. For example, prepositions like the word "into" take on a green color:  
 `<span style=color:limegreen> into </span>`
 
+## Styling codes
 In the definition-file "english.dat" (or genericly "language.dat") are categories (below in capitals) of words/strings listed that will get each their own style. Below are listed per category:
 * categorial headers
 * one sample string to be styled (a line in the definition-file)
@@ -38,14 +39,12 @@ Explanation: the verb (or verb-part) is colored magenta; a pinkish color that is
         "AMBIGUOUS WORD-FUNCTIONS TO HANDLE"]
 
 
+## Additional remarks
+The stylable strings / line of the language.dat file have the following characteristics:
+* they are a punctuation, like "." or "?"
+* they are either a word or a word-part; for example to identify the verbal past tense the string "ed " can be used.
+* the strings can be prepended or postpended with space like " be ".
 
+False positives
 
-
-
-In the language.dat file one word per line is 
-
-I will list them with the matching style:
-
-PUNCTUATION OF SENTENCES TO HANDLE
-After these word
 
