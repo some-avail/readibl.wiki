@@ -25,13 +25,18 @@ Explanation: A line-break is placed BEFORE the word "that" so that a subsentence
 
 VERBS TO HANDLE  
  be  
-Styling code: `"<span style=color:magenta>" & line & "</span>"`  
+Styling code: `<span style=color:magenta>" & line & "</span>`  
 Explanation: the verb (or verb-part) is colored magenta; a pinkish color that is pretty strong highlighting because are so important in a sentence.  
+  
+SIGNAL-WORDS TO HANDLE  
+princip  
+Styling code:`<span style=color:#ff6600>" & line & "</span>`
+Explanation: Color is reddish orange. The current set of signal-words is used to highlight words that have a scientific relevance. Previously these words were also used to create the summary but the summary is now based on summary_language.dat (summary_english.dat for english). Of course you can adjust the list to create your own signal-words / highlights.
 
 
 To do: explain other categories:
 
-        "SIGNAL-WORDS TO HANDLE",
+        
         "LINK-WORDS TO HANDLE",
         "PREPOSITIONS TO HANDLE",
         "NOUN-ANNOUNCERS TO HANDLE",
