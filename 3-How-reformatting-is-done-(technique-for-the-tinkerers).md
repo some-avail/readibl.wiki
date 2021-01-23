@@ -33,11 +33,24 @@ princip
 Styling code:`<span style=color:#ff6600>" & line & "</span>`
 Explanation: Color is reddish orange. The current set of signal-words is used to highlight words that have a scientific relevance. Previously these words were also used to create the summary but the summary is now based on summary_language.dat (summary_english.dat for english). Of course you can adjust the list to create your own signal-words / highlights.
 
+LINK-WORDS TO HANDLE
+ and  
+Styling code: `"<span style=color:red>" & line & "</span>"`
+Explanation: This group concerns words that compare or link sentence-parts but cannot be seen as a separate sentence.
+
+PREPOSITIONS TO HANDLE
+ on  
+Styling code: "<span style=color:limegreen>" & line & "</span>"
+Explanation: Prepositions (green) are also usefull to separate word-groups.
+
+
+
+
+
 
 To do: explain other categories:
 
         
-        "LINK-WORDS TO HANDLE",
         "PREPOSITIONS TO HANDLE",
         "NOUN-ANNOUNCERS TO HANDLE",
         "NOUN-REPLACERS TO HANDLE",
