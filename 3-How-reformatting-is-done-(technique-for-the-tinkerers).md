@@ -30,31 +30,33 @@ Explanation: the verb (or verb-part) is colored magenta; a pinkish color that is
   
 SIGNAL-WORDS TO HANDLE  
 princip  
-Styling code:`<span style=color:#ff6600>" & line & "</span>`
-Explanation: Color is reddish orange. The current set of signal-words is used to highlight words that have a scientific relevance. Previously these words were also used to create the summary but the summary is now based on summary_language.dat (summary_english.dat for english). Of course you can adjust the list to create your own signal-words / highlights.
+Styling code:`<span style=color:#ff6600>" & line & "</span>`  
+Explanation: Color is reddish orange. The current set of signal-words is used to highlight words that have a scientific relevance. Previously these words were also used to create the summary but the summary is now based on summary_language.dat (summary_english.dat for english). Of course you can adjust the list to create your own signal-words / highlights.  
 
-LINK-WORDS TO HANDLE
+LINK-WORDS TO HANDLE  
  and  
-Styling code: `"<span style=color:red>" & line & "</span>"`
-Explanation: This group concerns words that compare or link sentence-parts but cannot be seen as a separate sentence.
+Styling code: `"<span style=color:red>" & line & "</span>"`  
+Explanation: This group concerns words that compare or link sentence-parts but cannot be seen as a separate sentence.  
 
-PREPOSITIONS TO HANDLE
+PREPOSITIONS TO HANDLE  
  on  
-Styling code: "<span style=color:limegreen>" & line & "</span>"
-Explanation: Prepositions (green) are also usefull to separate word-groups.
+Styling code: "<span style=color:limegreen>" & line & "</span>"  
+Explanation: Prepositions (green) are also usefull to separate word-groups.  
+  
+NOUN-ANNOUNCERS TO HANDLE  
+The 
+Styling code: `"<span style=color:#b35919>" & line & "</span>"`
+Explanation: The color is light-brown. These words announce a group of words with at least 1 noun in it. Also adverbs, adjectives and chained nouns can be part of this group.
 
+NOUN-REPLACERS TO HANDLE
+ I 
+Styling code: "<span style=color:darkturquoise>" & line & "</span>"
+Explanation: These words replace or stand for nouns, hence they are also called pronouns. 
 
-
-
-
-
-To do: explain other categories:
-
-        
-        "PREPOSITIONS TO HANDLE",
-        "NOUN-ANNOUNCERS TO HANDLE",
-        "NOUN-REPLACERS TO HANDLE",
-        "AMBIGUOUS WORD-FUNCTIONS TO HANDLE"]
+AMBIGUOUS WORD-FUNCTIONS TO HANDLE
+ to 
+Styling code: "<span style=color:#e6b800>" & line & "</span>"
+Explanation: The color is ochre-yellow. These words indicate a verbs or some other function (because verbs are crucial to understand a sentence). The example " to " often announces a verb (I want to walk), but it can also be just a preposition (he goes to school).
 
 
 ## Additional remarks
