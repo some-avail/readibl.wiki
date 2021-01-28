@@ -1,4 +1,4 @@
-The reformatting is done by taking the text and surrounding words or word-parts with html-markup-styling. For example, prepositions like the word "into" take on a green color:  
+The reformatting is done by surrounding the words or word-parts of the text with html-markup-styling. For example, prepositions like the word "into" take on a green color:  
 `<span style=color:limegreen> into </span>`
 
 ## Styling codes
