@@ -15,7 +15,7 @@ To reformat a text or webpage do the following (basic mode):
     2. Case of:
         1. Clipboard-text. It will transferred to the right panel for initial assesment.
         2. Clipboard-weblink. The weblink will be copied to the textbox below. Also the corresponding website is retrieved and put in the first textbox (where the pasted item was). Also the retrieved text will be displayed on the right panel, still not reformatted.
-    3. After another button-click the word-frequencies will calculated, to give an impression of the content of the text.
+    3. After another button-click the word-frequencies will be calculated, to give an impression of the content of the text.
     4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
 
 ## Text-language (processing language) drowdown
