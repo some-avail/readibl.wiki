@@ -9,7 +9,7 @@ After start-up you get the following web-interface:
 
 To reformat a text or webpage do the following (basic mode):
 1. Copy a piece of text or a weblink.
-2. Load or reload the page thru above link so that the state of the image arises.
+2. Load or reload the page (http://127.0.0.1:5050/flashread-form) so that the state of the image arises.
 3. Click the button choose-and-run repetitively to perform the actions from the radio-buttons below the main button. (web-servers that work without javascript have often only one button to Submit).
     1. The clipboard-text will be pasted to the box below.
     2. Case of:
