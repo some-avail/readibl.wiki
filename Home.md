@@ -8,7 +8,7 @@ After start-up you get the following web-interface:
 ![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/after_readibl.png)
 
 To reformat a text or webpage do the following (basic mode):
-1. Copy a piece of text of a weblink.
+1. Copy a piece of text or a weblink.
 2. Load or reload the page thru above link so that the state of the image arises.
 3. Click the button choose-and-run repetitively to perform the actions from the radio-buttons below the main button. (web-servers that work without javascript have often only one button to Submit).
     1. The clipboard-text will be pasted to the box below.
