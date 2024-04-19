@@ -54,6 +54,8 @@ See above at Advanced mode.
 ### Summarize your text (checkbox)
 Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language_subject.dat, like summary_english_default.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one. The summarize-option works only in the extraction-mode or off-site-mode (see following option). After creating a new file "summary_somelang_subjectx.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
 
+### Contents-generation (experimental)
+In case of off-site rendering (see below), content-generation can be used. It works reasonably for sites like wikipedia, but for pasted texts it does not yet work that well.
 
 ### In-site reformatting (checkbox)
 Until now the way to go was extract text from webpages, reformat it and put in the right panel (extraction or off-site mode). By checking this box (together with jump-to-end, and the first radio-button) you can format the text within the original website, thus keeping the format and pictures that belong to it. Most but not all sites can be reformatted this way. (some use obscure html-elements for example). For now you have to do the pasting thing to get the website reformatted. In an ideal situation one could navigate the reformatted website but that can not be done with Readibl. That would require a dedicated browser I think. 
