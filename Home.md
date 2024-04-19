@@ -2,12 +2,12 @@
 Readible is a program to format text coming from the clipboard, either as a chunk of text or as a web-link (to a html-text). After installation, the program must be started. Once started it works as a local webserver serving one page for now. It can then be accessed in any web-browser thru the weblink:
 [http://localhost:5050/flashread-form](http://localhost:5050/flashread-form)
 
-## Basic usage
 After start-up you get the following web-interface:
 
 ![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/Readibl_startup_screen.png)
 
-To reformat a text or webpage do the following (basic mode):
+## Basic usage in stepped mode
+To reformat a text or webpage do the following (stepped mode):
 1. Copy a piece of text or a weblink.
 2. Load or reload the page (http://127.0.0.1:5050/flashread-form) so that the state of the image arises.
 3. Click the button choose-and-run repetitively to perform the actions from the radio-buttons below the main button. (web-servers that work without javascript have often only one button to Submit).
