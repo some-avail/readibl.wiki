@@ -18,15 +18,16 @@ To reformat a text or webpage do the following (stepped mode):
     3. After another button-click the word-frequencies will be calculated, to give an impression of the content of the text.
     4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
 
-## Jump-mode for advanced users
+## Advanced usage with jump-mode
 If you have some experience with the user-interface you can check the check-box Jump-to-end-step. When clicking the button Choose-and-run, Readibl gives immediately the end-result without intermediate steps. This only works when the first radio-button is selected.
 
 ## Explanation of the controls
 
 ### Summary-dropdown element
 By selecting a non-empty summary you can either (or both):
-* highlight the words that are listed in the summary.
-* extract the sentences in which the words occur. 
+* highlight the words in the article that are listed in the summary.
+* extract the sentences from the article in which the words occur. The summary-words in the extractions are also highlighted.
+
 
 
 ### Text-language (processing language) drowdown
