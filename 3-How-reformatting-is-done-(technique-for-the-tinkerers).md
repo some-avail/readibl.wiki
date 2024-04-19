@@ -2,7 +2,7 @@ The reformatting is done by surrounding the words or word-parts of the text with
 `<span style=color:limegreen> into </span>`
 
 ## Styling codes
-In the definition-file "english.dat" (or genericly "language.dat") are categories (below in capitals) of words/strings listed that will get each their own style. Below are listed per category:
+In the definition-file "parse_english.dat" (or genericly "parse_language.dat") are categories (below in capitals) of words/strings listed that will get each their own style. Below are listed per category:
 * categorial headers
 * one sample string to be styled (a line in the definition-file)
 * the html-styling code (the word "line" designates the stylable string)
