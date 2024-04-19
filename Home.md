@@ -67,7 +67,7 @@ The above option reformats in the website itself, thus loading that website inst
 In the normal situation, when starting Readibl, the most important data-files are validated. These concern the parse-files and the summary-files. Things like incorrect section-separators, empty sections etc. are evaluated and listed at startup. Hence you can correct them if needed.
 
 ### Comparison of summary-files (CSF)
-- CSF can be activated by entering the two summary-names in the options-file (settings_flashread.conf) at the relevant option.
+- since 0.95, CSF can be activated by entering the two summary-names in the options-file (settings_flashread.conf) at the relevant option.
 - reload Readibl and the diffs are shown in the startup-screen.
 - resetting the file-names to dummy-names will restore the generic data-file-validation on startup.
 
