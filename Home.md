@@ -18,6 +18,9 @@ To reformat a text or webpage do the following (stepped mode):
     3. After another button-click the word-frequencies will be calculated, to give an impression of the content of the text.
     4. At the last click finally the text will be reformated, based on the chosen text-language and tag-list, which are the drop-down-boxes of right of the left panel.
 
+## Jump-mode for advanced users
+If you have some experience with the user-interface you can check the check-box Jump-to-end-step. When clicking the button Choose-and-run, Readibl gives immediately the end-result without intermediate steps. This only works when the first radio-button is selected.
+
 ## Explanation of the controls
 
 ### Text-language (processing language) drowdown
@@ -27,7 +30,7 @@ Select the text-language dropdown matching the language of the text you want to 
 The tag-list dropdown allows you to pick which html-element(s) must be parsed for reformatting. Most content is stored the paragraph-element. In extraction-mode it usefull to extract the headings as well. If you want for example (un)ordered lists to be reformatted, you can "Full list".
 
 ### Jump to end (checkbox)
-When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
+See above at Advanced mode.
 
 ### Summarize your text (checkbox)
 Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language_subject.dat, like summary_english_default.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one. The summarize-option works only in the extraction-mode or off-site-mode (see following option). After creating a new file "summary_somelang_subjectx.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
