@@ -28,6 +28,14 @@ By selecting a non-empty summary you can either (or both):
 * highlight the words in the article that are listed in the summary.
 * extract the sentences from the article in which the words occur. The summary-words in the extractions are also highlighted.
 
+### Use multi-summary (checkbox)
+With multi-summary checked you can use multiple summaries for either highlighting or extraction. You can inform Readibl about which summaries you want to use thru the file: data_files/list-of-summaries.lst
+
+You can enter an ordered list of summaries between the list-separators. If the list-seps are changed or have no valid summaries between them, Readibl revert to using the normal single summary. A message is shown at the status-text. Below the separated list you can put previously used batches so that you can quickly copy them back if needed to.
+
+You get up to six colors from each listed summary when they are used in the separated list. The different colors match the order of the summaries. As an example I like to use the journalistic set as follows:
+1* generic
+
 
 
 ### Text-language (processing language) drowdown
