@@ -21,18 +21,20 @@ To reformat a text or webpage do the following (stepped mode):
 ## Text-language (processing language) drowdown
 Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files parse_english.dat and parse_dutch.dat exist (parse_ prefix added since 0.94). However new files can be created, like for example parse_french.dat. You can model a new file french.dat after the file parse_english.dat. The existence of the file must be announced in settings_flashread.conf which is the general config-file for Readibl. Just add ",,french" without the quotes after the line starting with "text-language". The setup of the file parse_language.dat will be treated in another place. After creating a new file "parse_newlang.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
 
-## Tag-list dropdown
+## Explanation of the controls
+
+### Tag-list dropdown
 The tag-list dropdown allows you to pick which html-element(s) must be parsed for reformatting. Most content is stored the paragraph-element. In extraction-mode it usefull to extract the headings as well. If you want for example (un)ordered lists to be reformatted, you can "Full list".
 
-## Jump to end (checkbox)
+### Jump to end (checkbox)
 When you just loaded Readibl, thus being in the starting-position, you can check the box "Jump-to-end-step". Thus perform the task of the last radio-button (reformat transferred text) without the intermediate steps. This only works when the first radio-button is selected.
 
-## Summarize your text (checkbox)
+### Summarize your text (checkbox)
 Checking the summary-box will not extract the whole text but only sentences with the words listed in the file with the name summary_language_subject.dat, like summary_english_default.dat. The first few sentences will be extracted anyway, but after that, only the listed ones. The delivered summary-file is more of a scientific selection, but you can make you own or multiple summary-files, for like history, policy-science, journalism etc. For now you have to manually (re)name the files to keep them apart and select a specific one. The summarize-option works only in the extraction-mode or off-site-mode (see following option). After creating a new file "summary_somelang_subjectx.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
 
 
-## In-site reformatting (checkbox)
+### In-site reformatting (checkbox)
 Until now the way to go was extract text from webpages, reformat it and put in the right panel (extraction or off-site mode). By checking this box (together with jump-to-end, and the first radio-button) you can format the text within the original website, thus keeping the format and pictures that belong to it. Most but not all sites can be reformatted this way. (some use obscure html-elements for example). For now you have to do the pasting thing to get the website reformatted. In an ideal situation one could navigate the reformatted website but that can not be done with Readibl. That would require a dedicated browser I think. 
 
-## Open result in new tab (checkbox)
+### Open result in new tab (checkbox)
 The above option reformats in the website itself, thus loading that website instead of Readibl. Hence the option to open a website in a new tab. There is however a little catch to reckon with. To make this option work, you must check the box and press the main button, so that the readible-server gets the info that new tabs must be created instead of loading in the current tab. After that this option is checked it will propagate in subsequent tabs. The other way around to disable this checkbox, you have to reload the main Readibl tab (or another one) by pressing enter in the address-bar of press F5.
