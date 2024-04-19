@@ -60,3 +60,11 @@ Until now the way to go was extract text from webpages, reformat it and put in t
 
 ### Open result in new tab (checkbox)
 The above option reformats in the website itself, thus loading that website instead of Readibl. Hence the option to open a website in a new tab. There is however a little catch to reckon with. To make this option work, you must check the box and press the main button, so that the readible-server gets the info that new tabs must be created instead of loading in the current tab. After that this option is checked it will propagate in subsequent tabs. The other way around to disable this checkbox, you have to reload the main Readibl tab (or another one) by pressing enter in the address-bar of press F5.
+
+## Special functions
+
+### Data-file-validation
+In the normal situation, when starting Readibl, the most important data-files are validated. These concern the parse-files and the summary-files. Things like incorrect section-separators, empty sections etc. are evaluated and listed at startup. Hence you can correct them if needed.
+
+### Comparison of summary-files
+
