@@ -5,7 +5,7 @@ Readible is a program to format text coming from the clipboard, either as a chun
 ## Basic usage
 After start-up you get the following web-interface:
 
-![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/after_readibl.png)
+![Web-user-interface](https://github.com/some-avail/readibl/blob/main/screenshots/Readibl_startup_screen.png)
 
 To reformat a text or webpage do the following (basic mode):
 1. Copy a piece of text or a weblink.
