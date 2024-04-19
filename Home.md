@@ -23,6 +23,12 @@ If you have some experience with the user-interface you can check the check-box 
 
 ## Explanation of the controls
 
+### Summary-dropdown element
+By selecting a non-empty summary you can either (or both):
+* highlight the words that are listed in the summary.
+* extract the sentences in which the words occur. 
+
+
 ### Text-language (processing language) drowdown
 Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files parse_english.dat and parse_dutch.dat exist (parse_ prefix added since 0.94). However new files can be created, like for example parse_french.dat. You can model a new file french.dat after the file parse_english.dat. The existence of the file must be announced in settings_flashread.conf which is the general config-file for Readibl. Just add ",,french" without the quotes after the line starting with "text-language". The setup of the file parse_language.dat will be treated in another place. After creating a new file "parse_newlang.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
 
