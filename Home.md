@@ -34,8 +34,12 @@ With multi-summary checked you can use multiple summaries for either highlightin
 You can enter an ordered list of summaries between the list-separators. If the list-seps are changed or have no valid summaries between them, Readibl revert to using the normal single summary. A message is shown at the status-text. Below the separated list you can put previously used batches so that you can quickly copy them back if needed to.
 
 You get up to six colors from each listed summary when they are used in the separated list. The different colors match the order of the summaries. As an example I like to use the journalistic set as follows:
-1* generic
+1. generic
+2. source
+3. place
+4. time
 
+The (fixed) color-order is: ocre, green, blue, reddish, purplish, grey.
 
 
 ### Text-language (processing language) drowdown
