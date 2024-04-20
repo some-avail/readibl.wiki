@@ -73,3 +73,12 @@ In the normal situation, when starting Readibl, the most important data-files ar
 - reload Readibl and the diffs are shown in the startup-screen.
 - resetting the file-names to dummy-names will restore the generic data-file-validation on startup.
 
+## Options in file settings_flashread.conf
+
+The file settings_flashread.conf holds all the options of Readibl. The top of the file gives a short description of its working:
+This is a configuration file for flashread / Readibl
+Per line there are four fields related to the option:
+name, value, description and value-list.
+the fields are separated by a triple underscore-sign
+Please normally use lower case letters
+
