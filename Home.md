@@ -80,7 +80,10 @@ The file settings_flashread.conf holds all the options of Readibl. The top of th
 - Every option uses one line (but it may line-wrapped in your editor)
 - Per line there are four fields related to the option:
 - name, value, description and value-list.
-- the fields are separated by a triple underscore-sign
+- The fields are separated by a triple underscore-sign
+- The value-list-elements are separated by a double comma
 - Please normally use lower case letters
+- Options can disabled by prefixing a hash-sign
 
-It is best to create a copy before tinkering with the file. 
+It is best to create a copy before tinkering with the file. Most options are self-explanatory following above pattern. 
+I only want to add that checkbox-options are clustered in sets, whereby the startup-values can be entered thru the settings also for all items of the set. Currently there is one set of 5 elements, and one set of 1 element.
