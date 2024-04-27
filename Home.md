@@ -41,6 +41,7 @@ You get up to six colors from each listed summary when they are used in the sepa
 
 The (fixed) color-order is: ocre, green, blue, reddish, purplish, grey.
 
+Since rdb 0.9504 (i think) an option has been added to the settings-file in which one can set the preference to either multi-multi (false) or single-multi (true). Multi-multi means use multiple summaries both for highlighting and for extraction. Single-multi (default) means apply multi-sum coloring but only extract words from the selected summary.
 
 ### Text-language (processing language) drowdown
 Select the text-language dropdown matching the language of the text you want to reformat. For now only Dutch and English are implemented. Selecting a language will point Readibl to a definition-file, in which the processing-data is located. For now only the files parse_english.dat and parse_dutch.dat exist (parse_ prefix added since 0.94). However new files can be created, like for example parse_french.dat. You can model a new file french.dat after the file parse_english.dat. The existence of the file must be announced in settings_flashread.conf which is the general config-file for Readibl. Just add ",,french" without the quotes after the line starting with "text-language". The setup of the file parse_language.dat will be treated in another place. After creating a new file "parse_newlang.dat" you can evaluate / validate it by starting Readibl and looking at the validation-report (since 0.94).
